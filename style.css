@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: aliceblue;
+    line-height: 2;
+}
+
+.container{
+    display: flex;
+    min-height: 100vh;
+}
+
+.form-container{
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.error{
+    color: red;
+    font-size: 20px;
+}
+
+.form-container h1{
+    color: #2c3e50;
+    text-align: center;
+}
+
+.form-group{
+    margin-bottom: 1.2rem;
+}
+
+.form-group label{
+    display: block;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-left: 4.5rem;
+    font-size: 20px;
+}
+
+.form-group input{
+    width: 70%;
+    padding: 0.5rem;
+    border: 2x solid black;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border 0.3s ease;
+    margin-left: 4.5rem;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.submit-btn {
+  width: 50%;
+  padding: 0.8rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: 7.5rem;
+  margin-top: 20px;
+}
+
+.submit-btn:hover {
+  background-color: #2980b9;
+}
+
+.form-container h3{
+    margin-top: 20px;
+    margin-left: 200px;
+    color: red;
+}
+
+.form-container h3 a{
+    color: blue;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+.form-group span{
+    color: red;
+}
+
+.image-container {
+  flex: 1;
+  display: none; /* Hidden on mobile by default */
+  background-color: #e0e0e0;
+  position: relative;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .image-container {
+    display: block;
+  }
+  
+  .form-container {
+    padding: rem;
+  }
+}
+
+/* Password Strength Indicator (optional) */
+.password-strength {
+  height: 4px;
+  background: #eee;
+  margin-top: 0.5rem;
+  border-radius: 2px;
+}
+
+.strength-weak {
+  background: #e74c3c;
+  width: 25%;
+}
+
+.strength-medium {
+  background: #f39c12;
+  width: 50%;
+}
+
+.strength-strong {
+  background: #2ecc71;
+  width: 100%;
+}
+
